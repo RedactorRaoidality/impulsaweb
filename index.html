@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Fisioterapia Miguel Navarro | Catarroja</title>
+    <meta name="description" content="Recupera tu movilidad y vive sin dolor. Fisioterapia avanzada, osteopatía y rehabilitación deportiva personalizada en Catarroja (Valencia) con Miguel Navarro.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                </span>
+                <span class="logo-text">Miguel Navarro <span class="accent-text">Fisioterapia</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Tratamientos</a></li>
+                    <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#opiniones" class="nav-link">Opiniones</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/34634357001?text=Hola%20Miguel,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20para%20una%20cita." target="_blank" class="btn btn-primary btn-sm">Reservar Cita</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="tagline">Fisioterapia Basada en Evidencia</div>
+                    <h1>Recupera tu bienestar y <span class="gradient-text">vive sin limitaciones</span></h1>
+                    <p class="hero-description">
+                        Fisioterapia avanzada, osteopatía y rehabilitación personalizada en Catarroja. Te ayudamos a eliminar el dolor, mejorar tu movilidad y recuperar tu rendimiento con tratamientos 100% individuales y adaptados a ti.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/34634357001?text=Hola%20Miguel,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20para%20una%20cita." target="_blank" class="btn btn-primary btn-lg">Reservar por WhatsApp</a>
+                        <a href="#servicios" class="btn btn-secondary btn-lg">Ver Especialidades</a>
+                    </div>
+                    
+                    <!-- Quick Trust Badges -->
+                    <div class="trust-container">
+                        <div class="trust-item">
+                            <span class="trust-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#eab308" stroke="#eab308" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </span>
+                            <div>
+                                <strong>5.0 / 5.0</strong> en Google Maps (37 opiniones)
+                            </div>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                            </span>
+                            <div>
+                                <strong>Tratamiento Individual</strong> (Sin cabinas compartidas)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-card">
+                        <img src="images/hero_physio.png" alt="Fisioterapia avanzada en Catarroja" class="hero-image" id="heroImage">
+                        <div class="floating-badge">
+                            <div class="badge-icon">👍</div>
+                            <div>
+                                <h4>Tratamiento Manual</h4>
+                                <p>Terapia personalizada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Curve transition separator -->
+            <div class="section-divider">
+                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0 0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="services-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Especialidades & Tratamientos</h2>
+                    <p class="section-subtitle">Abordamos tu lesión o dolor de forma integral, combinando técnicas avanzadas de terapia manual con ejercicio terapéutico para garantizar resultados duraderos.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3>Fisioterapia Deportiva</h3>
+                        <p>Prevención de lesiones, readaptación y recuperación muscular para deportistas de todos los niveles. Vuelve a tu máximo nivel de forma segura.</p>
+                        <ul class="service-bullets">
+                            <li>Esguinces y roturas fibrilares</li>
+                            <li>Tendinopatías</li>
+                            <li>Readaptación al esfuerzo</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </div>
+                        <h3>Terapia Manual y Osteopatía</h3>
+                        <p>Técnicas manuales específicas para aliviar el dolor muscular y articular, mejorar la movilidad y restaurar el equilibrio natural de tu cuerpo.</p>
+                        <ul class="service-bullets">
+                            <li>Manipulación articular</li>
+                            <li>Masaje terapéutico profundo</li>
+                            <li>Movilización neural</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7h7m-7-7h7M5 19h4m-4-5h4m-4-5h4M5 5h4" />
+                            </svg>
+                        </div>
+                        <h3>Rehabilitación y Espalda</h3>
+                        <p>Tratamiento especializado para dolencias de columna. Aliviamos dolores crónicos y agudos mediante educación, terapia y pautas de movimiento.</p>
+                        <ul class="service-bullets">
+                            <li>Dolor lumbar y ciática</li>
+                            <li>Dolor cervical y cefaleas</li>
+                            <li>Hernias y contracturas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                            </svg>
+                        </div>
+                        <h3>Fisioterapia Invasiva</h3>
+                        <p>Técnicas avanzadas como Punción Seca para desactivar puntos gatillo miofasciales y acelerar la recuperación de lesiones musculares persistentes.</p>
+                        <ul class="service-bullets">
+                            <li>Punción Seca de puntos gatillo</li>
+                            <li>Alivio rápido de la rigidez</li>
+                            <li>Tratamientos focalizados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="sobre-mi" class="about-section">
+            <div class="container about-container">
+                <div class="about-image-wrapper">
+                    <div class="about-image-card">
+                        <img src="images/miguel_navarro.png" alt="Miguel Navarro Fisioterapeuta" class="about-image" id="aboutImage">
+                        <div class="about-experience">
+                            <span class="exp-number">5.0</span>
+                            <span class="exp-text">Estrellas en Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="tagline">Trato humano y profesional</div>
+                    <h2>Hola, soy Miguel Navarro</h2>
+                    <p class="about-lead">Mi filosofía es muy sencilla: no trato lesiones, trato a personas.</p>
+                    <p>
+                        Como fisioterapeuta colegiado, entiendo que cada cuerpo y cada lesión son únicos. Por eso, en mi consulta en Catarroja, he eliminado el modelo tradicional de salas de espera repletas y pacientes atendidos simultáneamente en cabinas.
+                    </p>
+                    <p>
+                        Aquí dispondrás de mi **atención exclusiva durante toda tu sesión**. Dedico el tiempo necesario a escucharte, realizar una valoración exhaustiva basada en ciencia y aplicar las mejores técnicas de terapia manual y ejercicios para que puedas retomar tu vida sin limitaciones y con total seguridad.
+                    </p>
+
+                    <div class="about-bullets">
+                        <div class="bullet-item">
+                            <span class="bullet-check">✓</span>
+                            <span><strong>Fisioterapeuta Colegiado:</strong> Garantía de profesionalidad.</span>
+                        </div>
+                        <div class="bullet-item">
+                            <span class="bullet-check">✓</span>
+                            <span><strong>Sesiones 100% Individuales:</strong> Sin prisas, adaptadas a tu evolución.</span>
+                        </div>
+                        <div class="bullet-item">
+                            <span class="bullet-check">✓</span>
+                            <span><strong>Educación y Prevención:</strong> Te doy las herramientas para evitar recaídas.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Google Reviews / Testimonials Section -->
+        <section id="opiniones" class="reviews-section">
+            <!-- Curve separator top -->
+            <div class="section-divider-top">
+                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0 0,0,321.39,56.44Z" class="shape-fill"></path>
+                </svg>
+            </div>
+            
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title text-white">Opiniones de Nuestros Pacientes</h2>
+                    <p class="section-subtitle text-white-muted">La satisfacción de las personas que confían en mí es el reflejo de nuestro compromiso diario. 37 reseñas con una nota media impecable de 5.0 en Google.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <!-- Review 1 -->
+                    <div class="review-card">
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+                        <p class="review-text">"Gran profesional. Se nota que sabe lo que hace desde el primer minuto. Fui por un dolor lumbar insoportable que llevaba arrastrando semanas y con dos sesiones he quedado como nuevo. Te explica todo a la perfección."</p>
+                        <div class="review-author">
+                            <div class="author-info">
+                                <strong>Carlos M.</strong>
+                                <span>Paciente de Catarroja</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card">
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+                        <p class="review-text">"Trato inmejorable y 100% individualizado. En otras clínicas te ponen máquinas y se van, pero Miguel está contigo toda la sesión, aplicando terapia manual y corrigiendo tus ejercicios. La recuperación de mi esguince de tobillo ha sido rapidísima."</p>
+                        <div class="review-author">
+                            <div class="author-info">
+                                <strong>Lucía R.</strong>
+                                <span>Deportista</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card">
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+                        <p class="review-text">"Totalmente recomendable. Fisioterapia seria, honesta y de alta calidad. Miguel es súper amable, atento y muy implicado con la mejoría. El local es impecable y se respira total tranquilidad durante la sesión."</p>
+                        <div class="review-author">
+                            <div class="author-info">
+                                <strong>Javier G.</strong>
+                                <span>Paciente Habitual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-cta text-center">
+                    <a href="https://maps.google.com/?cid=Clínica_Miguel_Navarro_Catarroja" target="_blank" class="btn btn-secondary-light">Ver las 37 reseñas en Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking / CTA Section -->
+        <section class="cta-section">
+            <div class="container cta-container">
+                <div class="cta-card">
+                    <div class="cta-badge">¡Agenda hoy mismo!</div>
+                    <h2>¿Listo para empezar tu recuperación?</h2>
+                    <p>No convivas con el dolor. Reserva una sesión de valoración completa y comienza a sentirte mejor desde el primer día.</p>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/34634357001?text=Hola%20Miguel,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20para%20una%20cita." target="_blank" class="btn btn-primary btn-lg">Reserva Directa por WhatsApp</a>
+                        <a href="tel:634357001" class="btn btn-outline-white btn-lg">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" class="btn-icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            Llamar al 634 35 70 01
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h2>¿Dónde estamos?</h2>
+                        <p class="contact-lead">Nuestra consulta está ubicada en una zona accesible y céntrica de Catarroja con fácil aparcamiento cercano.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Dirección</h3>
+                                    <p>Camí Real, 108, Bajo<br>46470 Catarroja, Valencia</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Teléfono / WhatsApp</h3>
+                                    <p><a href="tel:634357001" class="text-link">634 35 70 01</a> (Citas por WhatsApp preferido)</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Horario</h3>
+                                    <p>Lunes a Viernes<br>9:00 - 13:30 | 15:30 - 20:30<br>Sábados y Domingos: Cerrado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-panel">
+                        <h3>Déjanos tu mensaje</h3>
+                        <p>¿Tienes dudas sobre un tratamiento o deseas que te llamemos nosotros? Escríbenos y te responderemos en el mismo día.</p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nombre Completo</label>
+                                <input type="text" id="name" name="name" required placeholder="Ej. Juan Pérez">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono de contacto</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Ej. 600 000 000">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Cuéntanos brevemente qué te ocurre</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Ej. Dolor persistente de espalda, esguince reciente, etc..."></textarea>
+                            </div>
+                            <div class="form-check">
+                                <input type="checkbox" id="privacy" required>
+                                <label for="privacy">Acepto la política de protección de datos.</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Enviar Consulta</button>
+                            <div class="form-feedback" id="formFeedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    </span>
+                    <span class="logo-text text-white">Miguel Navarro <span class="accent-text">Fisioterapia</span></span>
+                </a>
+                <p>Tu clínica de confianza en Catarroja para recuperar el movimiento, mejorar tu rendimiento y aliviar dolores crónicos o agudos.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Enlaces rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#opiniones">Opiniones</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-booking">
+                <h4>Reserva online</h4>
+                <p>Nuestras citas se gestionan de manera cómoda a través de WhatsApp o mediante la plataforma Timp.pro.</p>
+                <a href="https://wa.me/34634357001?text=Hola%20Miguel,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20para%20una%20cita." target="_blank" class="btn btn-outline-white btn-sm btn-block">Chatear en WhatsApp</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Clínica de Fisioterapia Miguel Navarro. Todos los derechos reservados. Diseñado por un profesional local.</p>
+                <div class="footer-legal">
+                    <a href="#">Aviso Legal</a> | <a href="#">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
